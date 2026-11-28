@@ -1,0 +1,9 @@
+name = "aci-auth"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Публичный URL: https://aci-auth.<account>.workers.dev
+# После смены Railway-домена обновите UPSTREAM и: npm run deploy:worker
+
+[vars]
+UPSTREAM = "https://aci-discord-bot-c955.onbelmo.uk"
